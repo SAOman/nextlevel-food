@@ -1,3 +1,6 @@
+export const metadata = {
+title: 'All Meals – NextLevel Food',
+};
 export default async function MealDetailsPage({ params }) {
 const { mealSlug } = await params;
 return (
